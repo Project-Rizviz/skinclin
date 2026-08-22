@@ -1,0 +1,4 @@
+image_path,usability,blur,poor_focus,underexposed,overexposed,occluded,skin_not_visible,poor_framing,heavy_filter
+images/img_001.jpg,pass,0,0,0,0,0,0,0,0
+images/img_002.jpg,fail,1,1,0,0,0,0,0,0
+images/img_003.jpg,fail,0,0,1,0,0,0,1,0
