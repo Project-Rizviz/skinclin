@@ -5,7 +5,10 @@ import torch
 from PIL import Image
 from torch.utils.data import Dataset
 
-from .labels import QUALITY_LABELS
+try:
+    from .labels import QUALITY_LABELS
+except ImportError:
+    from labels import QUALITY_LABELS
 
 
 class ImageQualityDataset(Dataset):
